@@ -65,7 +65,7 @@ Restaurant management platform with role-based dashboards for menus, orders, res
 A modern fashion e-commerce platform for browsing curated collections, exploring products, and placing orders, featuring a responsive storefront and a secure admin dashboard for product, order, sales, and team management.
 
 **Technologies:** React, React Router, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
-**Links:** [GitHub Repository](https://github.com/asmimaanwerakhi/velora) · [Live Demo](https://s4-coral.vercel.app/)
+**Links:** [GitHub Repository](https://github.com/asmimaanwerakhi/velora) · [Live Demo]()
 
 ---
 
