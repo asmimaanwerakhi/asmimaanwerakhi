@@ -46,6 +46,14 @@
 
 ## 🚀 Featured Projects
 
+### Zayra
+
+A fashion e-commerce platform with a modern storefront for discovering products and collections, plus an admin area for managing products and content.
+
+**Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router, Node.js, Express.js, MongoDB, Mongoose, Cloudinary
+
+**Links:** [GitHub Repository](https://github.com/asmimaanwerakhi/zayra) · [Live Demo](https://zayra-eight.vercel.app/)
+
 ### Nexora
 
 Full-stack chat and calling app with direct and group messaging, media sharing, voice/video calls, and scheduled meetings.
